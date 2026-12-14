@@ -1,7 +1,7 @@
 import { MIDDLEWARE_REACT_LOADABLE_MANIFEST } from "next/dist/shared/lib/constants";
 
 export const eventData = {
-  date: "February 13, 2024",
+  date: "February 13, 2027",
   newReleases: [
     "Drillers",
     "Fantasy Tiles",
